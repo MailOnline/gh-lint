@@ -7,9 +7,9 @@
     "ghlint": "lib/cli/index.js"
   },
   "dependencies": {
-    "ajv": "^5.0.0",
+    "ajv": "^8.20.0",
     "ajv-keywords": "^2.0.0",
-    "glob": "^7.1.1",
+    "glob": "^15.0.9",
     "js-yaml": "^3.8.1",
     "minimist": "^1.2.0",
     "request": "^2.79.0",
